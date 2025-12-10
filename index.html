@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<head>
+    <link rel="stylesheet" href="index.css">
+    <title>paralela</title>
+
+</head>
+
+<body>
+    <div class="painel">
+        <h1> Grocery Bud</h1>
+        <input type="text" id="campoPesquisa" placeholder="Egg?">
+        <button onclick="salvar()">submit</button>
+        <div class="lista">
+            <ul id="lista"></ul>
+        </div>
+        <div class="clear">
+        <button onclick="limpar()" >clear itens</button>
+        </div>
+    </div>
+
+    <script>
+        const Itens = []
+
+        function salvar(){
+            var pesquisa = document.getElementById("campoPesquisa");
+            const item = pesquisa.value
+            Itens.push(item)
+            var linha = document.createElement('li')
+            lista.innerHTML = item
+            lista.appendChild(lista)
+            console.log(lista)
+        }
+        function limpar(){
+            const Itens = []
+            console.log(Itens)
+        }
+        
+    </script>
+
+</body>
+
+</html>

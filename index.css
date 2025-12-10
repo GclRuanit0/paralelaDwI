@@ -1,0 +1,15 @@
+body{
+    background-color: rgb(232, 236, 241);
+}
+.painel{
+    background-color: rgb(250, 252, 255);
+    border-radius: 10px;
+    padding: 100px;
+    justify-content: center;
+    justify-self: center;
+}
+.clear{
+    justify-content: center;
+    justify-self: center;
+
+}
